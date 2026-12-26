@@ -3,7 +3,6 @@
   "editor.fontFamily": "'DejaVu Sans'",
   "editor.minimap.enabled": false,
 
-  "sync.gist": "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",
   "workbench.colorTheme": "Gruvbox Dark Soft",
   "editor.fontSize": 15,
   "editor.defaultFormatter": "svipas.prettier-plus",
